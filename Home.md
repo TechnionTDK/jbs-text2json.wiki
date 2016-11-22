@@ -8,21 +8,24 @@ There is no need for a library, but a single well-written Java project.
 
 All texts should be taken from the site [Torat Emet](http://www.toratemetfreeware.com/online/a_root.html).
 
+* See URI scheme at https://github.com/TechnionTDK/jbs-core/wiki/URIScheme
+* See JSON output format at...
+
 HIGH:
 
 Text | URI and JSON
 ------------ | -------------
 תנ"ך + מפרשים | TBD
 משנה | TBD
-תלמוד בבלי | TBD
+תלמוד בבלי + מפרשים | TBD
 ספר המצוות | TBD
 משנה תורה להרמב"ם | TBD
-מדרש רבה על התורה | TBD
 
 MEDIUM:
 
 Text | URI and JSON
------------- | ------------- | -------------
+------------ | -------------
+מדרש רבה על התורה | TBD
 משנה תורה להרמב"ם: מפרשים | TBD
 שולחן ערוך + מפרשים | TBD
 מדרש תנחומא על התורה | TBD
