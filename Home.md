@@ -2,13 +2,23 @@
 
 There is no need for a library, but a single well-written Java project.
 
-1. The code should reside within a Gradle project.
+* The code should reside within a Gradle project.
 
-1. Producing jsons for the following texts:
+* Producing jsons for the following texts:
 
-Text | URL
------------- | -------------
-...| ...
+All texts should be taken from the site [Torat Emet](http://www.toratemetfreeware.com/online/a_root.html).
+
+Text | URI Scheme | JSON Format
+------------ | ------------- | -------------
+תנ"ך + מפרשים | TBD | TBD
+משנה | TBD | TBD
+תלמוד בבלי | TBD | TBD
+ספר המצוות | TBD | TBD
+משנה תורה להרמב"ם + מפרשים | TBD | TBD
+שולחן ערוך + מפרשים | TBD | TBD
+מדרש רבה על התורה | TBD | TBD
+מדרש תנחומא על התורה | TBD | TBD
+מדרש רבה על חמש מגילות | TBD | TBD
 
 3. Raw text may reside in this repo.
 
