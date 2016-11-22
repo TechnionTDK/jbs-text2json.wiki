@@ -8,17 +8,27 @@ There is no need for a library, but a single well-written Java project.
 
 All texts should be taken from the site [Torat Emet](http://www.toratemetfreeware.com/online/a_root.html).
 
-Text | URI Scheme | JSON Format
+HIGH:
+
+Text | URI and JSON
+------------ | -------------
+תנ"ך + מפרשים | TBD
+משנה | TBD
+תלמוד בבלי | TBD
+ספר המצוות | TBD
+משנה תורה להרמב"ם | TBD
+מדרש רבה על התורה | TBD
+
+MEDIUM:
+
+Text | URI and JSON
 ------------ | ------------- | -------------
-תנ"ך + מפרשים | TBD | TBD
-משנה | TBD | TBD
-תלמוד בבלי | TBD | TBD
-ספר המצוות | TBD | TBD
-משנה תורה להרמב"ם + מפרשים | TBD | TBD
-שולחן ערוך + מפרשים | TBD | TBD
-מדרש רבה על התורה | TBD | TBD
-מדרש תנחומא על התורה | TBD | TBD
-מדרש רבה על חמש מגילות | TBD | TBD
+משנה תורה להרמב"ם: מפרשים | TBD
+שולחן ערוך + מפרשים | TBD
+מדרש תנחומא על התורה | TBD
+מדרש רבה על חמש מגילות | TBD
+ליקוטי מוהר"ן | TBD
+
 
 3. Raw text may reside in this repo.
 
