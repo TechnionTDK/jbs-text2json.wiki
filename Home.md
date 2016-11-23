@@ -1,3 +1,7 @@
+# text2json
+
+* [[JBS URI Scheme|URIScheme]] - here we explain the URI scheme that is used in the project. Note the scheme is constantly evolving.
+
 # Initial description for Sprint 1
 
 There is no need for a library, but a single well-written Java project.
