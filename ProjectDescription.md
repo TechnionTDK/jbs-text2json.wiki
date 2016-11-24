@@ -33,14 +33,14 @@ Text | URI and JSON
 ליקוטי מוהר"ן | TBD
 
 
-3. Raw text may reside in this repo.
+* Raw text may reside in this repo.
 
-1. Output json should reside in a separate repo called **jbs-text**. The repo should have a well-organized directory structure that we should define together with Oren.
+* Output json should reside in a separate repo called **jbs-text**. The repo should have a well-organized directory structure that we should define together with Oren.
 
-1. Testing - a comprehensive set of automatic JUnit tests should be developed to verify the correctness of the parsers.
+* Testing - a comprehensive set of automatic JUnit tests should be developed to verify the correctness of the parsers.
 
-1. Modularity - each parser should defined in a separate unit of code (class).
+* Modularity - each parser should defined in a separate unit of code (class).
 
-1. Reusability - common parsing (and testing) functionality should be shared among the parsers.
+* Reusability - common parsing (and testing) functionality should be shared among the parsers.
 
-1. Extensibility - it should be easy to add another parser for a different raw text.
+* Extensibility - it should be easy to add another parser for a different raw text.
