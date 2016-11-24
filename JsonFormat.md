@@ -14,21 +14,30 @@ The internal structure of each subject depends on the specific text it comes fro
 
 # Json attributes relevant to all objects
 
+**NOTE**: when specifying any URI, no prefix is needed, just the identifier, that is: "tanach-1-1-1" and not "jbr:tanach-1-1-1"
+
 Attribute | Value | Comments
 ------------ | ------------- | ------------
-"uri" | the subject's URI, e.g., "jbr:tanach-1-1-1", "jbr:tanach-1-1-1#rashi" |
+"uri" | the subject's URI, e.g., "tanach-1-1-1", "tanach-1-1-1#rashi" |
 "text" | The text corresponding to the subject | 
 "titles" | an array holding one or more titles describing the subject | Make it simple to add more titles. By default, take the title that exists in the text
-"sefer" | the URI of the containing sefer, e.g., "jbr:tanach-1" |
+"sefer" | the URI of the containing sefer, e.g., "tanach-1" |
 
 # Additional Json attributes for the Tanach & Mefarshim
 
 Attribute | Value | Comments
 ------------ | ------------- | ------------
-"parasha" | the URI of the containing parasha, e.g., "jbr:parasha-1" |
-"perek" | the URI of the containing perek, e.g., "jbr:tanach-1-1" |
+"parasha" | the URI of the containing parasha, e.g., "parasha-1" |
+"perek" | the URI of the containing perek, e.g., "tanach-1-1" |
 "positionInPerek" | the serial number of the element within the perek, e.g., 5 |
 "positionInParasha" | the serial number of the element within the parasha, e.g., 110 |
+
+# Additional Json attributes for SeferHamitzvot
+
+Attribute | Value | Comments
+------------ | ------------- | ------------
+"mitzvaType" | can be either "MitzvatAse" or "MitzvatLoTaase" | "MitzvatAse" is relevant for the mitzvot in part 3, and "MitzvatLoTaase" for those in part 4.
+
 
 # About the tags attribute
 The *tags* array is not relevant for text2json but for the teams working on the taggers.
