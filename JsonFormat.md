@@ -10,13 +10,26 @@ A typical JBS JSON file has a top-level object containing an array of **subjects
 {last subject...}**]**  
 }
 
-Each subject is a JSON object having the following attributes:
+The internal structure of each subject depends on the specific text it comes from.
+
+# Json object for the Tanach & Mefarshim
+
+Attribute | Value | Comments
+------------ | ------------- | ------------
+"uri" | the subject's URI, e.g., "jbr:tanach-1-1-1", "jbr:tanach-1-1-1#rashi" |
+"text" | The text corresponding to the subject | 
+"titles" | an array holding one or more titles describing the subject | Make it simple to add more titles. By default, take the title that exists in the text
+"sefer" | the URI of the containing sefer, e.g., "jbr:tanach-1" |
+"parasha" | the URI of the containing parasha, e.g., "jbr:parasha-1" |
+"perek" | the URI of the containing perek, e.g., "jbr:tanach-1-1" |
+"positionInPerek" | the serial number of the element within the perek, e.g., 5 |
+"positionInParasha" | the serial number of the element within the parasha, e.g., 110 |
+
+# About the tags attribute
+The *tags* array is not relevant for text2json but for the teams working on the taggers.
 
 Attribute (Name) | Value | Required?
 ------------ | ------------- | ------------
-"uri" | the subject's URI, e.g., "jbr:tanach-1-1-1" | Yes
-"text" | The text corresponding to the subject | No
-"titles" | an array holding one or more titles describing the subject | No
 "tags" | an array holding one or more tags attached on the subject's text | No
 
 ## An Example JSON
