@@ -27,18 +27,18 @@ Attribute | Value | Comments | Related RDF Triplet
 
 # Additional Json attributes for the Tanach & Mefarshim
 
-Attribute | Value | Comments
------------- | ------------- | ------------
-"parasha" | the URI of the containing parasha, e.g., "parasha-1" |
-"perek" | the URI of the containing perek, e.g., "tanach-1-1" |
-"positionInPerek" | the serial number of the element within the perek, e.g., 5 |
-"positionInParasha" | the serial number of the element within the parasha, e.g., 110 |
+Attribute | Value | Comments | Related RDF Triplet
+------------ | ------------- | ------------ | ------------
+"parasha" | the URI of the containing parasha, e.g., "parasha-1" | | "uri", "jbo:container", "parasha-uri"
+"perek" | the URI of the containing perek, e.g., "tanach-1-1" | | "uri", "jbo:container", "perek-uri"
+"positionInPerek" | the serial number of the element within the perek, e.g., 5 | | "uri", jbo:positionInPerek, 5
+"positionInParasha" | the serial number of the element within the parasha, e.g., 110 | | "uri", jbo:positionInParasha, 110
 
 # Additional Json attributes for SeferHamitzvot
 
-Attribute | Value | Comments
------------- | ------------- | ------------
-"mitzvaType" | can be either "MitzvatAse" or "MitzvatLoTaase" | "MitzvatAse" is relevant for the mitzvot in part 3, and "MitzvatLoTaase" for those in part 4.
+Attribute | Value | Comments | Related RDF Triplet
+------------ | ------------- | ------------ | --------------
+"mitzvaType" | can be either "MitzvatAse" or "MitzvatLoTaase" | "MitzvatAse" is relevant for the mitzvot in part 3, and "MitzvatLoTaase" for those in part 4. | "uri", rdf:type, mitzvaType (with jbo prefix)
 
 
 # About the tags attribute
