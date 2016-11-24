@@ -14,14 +14,16 @@ The internal structure of each subject depends on the specific text it comes fro
 
 # Json attributes relevant to all objects
 
-**NOTE**: when specifying any URI, no prefix is needed, just the identifier, that is: "tanach-1-1-1" and not "jbr:tanach-1-1-1"
+**NOTES**:
+* For team text2json: When specifying any URI, no prefix is needed, just the identifier, that is: "tanach-1-1-1" and not "jbr:tanach-1-1-1"
+* The column "Related RDF Triplet" is meant for the json23plet team.
 
-Attribute | Value | Comments
------------- | ------------- | ------------
-"uri" | the subject's URI, e.g., "tanach-1-1-1", "tanach-1-1-1#rashi" |
-"text" | The text corresponding to the subject | 
-"titles" | an array holding one or more titles describing the subject | Make it simple to add more titles. By default, take the title that exists in the text
-"sefer" | the URI of the containing sefer, e.g., "tanach-1" |
+Attribute | Value | Comments | Related RDF Triplet
+------------ | ------------- | ------------ | ----------------
+"uri" | the subject's URI, e.g., "tanach-1-1-1", "tanach-1-1-1#rashi" | | "jbr" prefix should be added all resources
+"text" | The text corresponding to the subject | | uri, jbo:text, "The text..."
+"titles" | an array holding one or more titles describing the subject | Make it simple to add more titles. By default, take the title that exists in the text | For each title: "uri", "rdfs:label", "The Title..."
+"sefer" | the URI of the containing sefer, e.g., "tanach-1" | | "uri", "jbo:container", "sefer-uri"
 
 # Additional Json attributes for the Tanach & Mefarshim
 
