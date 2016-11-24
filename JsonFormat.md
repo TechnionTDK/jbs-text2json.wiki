@@ -12,7 +12,7 @@ A typical JBS JSON file has a top-level object containing an array of **subjects
 
 The internal structure of each subject depends on the specific text it comes from.
 
-# Json object for the Tanach & Mefarshim
+# Json attributes relevant to all objects
 
 Attribute | Value | Comments
 ------------ | ------------- | ------------
@@ -20,6 +20,11 @@ Attribute | Value | Comments
 "text" | The text corresponding to the subject | 
 "titles" | an array holding one or more titles describing the subject | Make it simple to add more titles. By default, take the title that exists in the text
 "sefer" | the URI of the containing sefer, e.g., "jbr:tanach-1" |
+
+# Additional Json attributes for the Tanach & Mefarshim
+
+Attribute | Value | Comments
+------------ | ------------- | ------------
 "parasha" | the URI of the containing parasha, e.g., "jbr:parasha-1" |
 "perek" | the URI of the containing perek, e.g., "jbr:tanach-1-1" |
 "positionInPerek" | the serial number of the element within the perek, e.g., 5 |
