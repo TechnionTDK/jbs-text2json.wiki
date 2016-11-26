@@ -31,6 +31,7 @@ Attribute | Value | Comments | Related RDF Triplet
 ------------ | ------------- | ------------ | ------------
 "parasha" | the URI of the containing parasha, e.g., "parasha-1" | | "uri", "jbo:container", "parasha-uri"
 "perek" | the URI of the containing perek, e.g., "tanach-1-1" | | "uri", "jbo:container", "perek-uri"
+"interprets" | the URI of the pasuk being interpreted, e.g., "tanach-1-1-1" | relevant only for mefarshim | "uri", "jbo:interprets", "pasuk-uri"
 "positionInPerek" | the serial number of the element within the perek, e.g., 5 | | "uri", jbo:positionInPerek, 5
 "positionInParasha" | the serial number of the element within the parasha, e.g., 110 | | "uri", jbo:positionInParasha, 110
 
