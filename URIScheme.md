@@ -20,8 +20,8 @@ Primary text id | tanach
 Secondary text ids | see list in table below
 Primary text URI | **jbr:tanach-x-y-z**, where x is number of the book, y number of the perek, z number of the pasuk
 Primary text URI examples | **jbr:tanach-1-1-1** (בראשית פרק א פסוק א), **tanach-10-5-4** (מלכים א פרק ה פסוק ד)
-Secondary text URI | **jbr:tanach-x-y-z#secondary**, where secondary is the id of the secondary text
-Secondary text URI examples | **jbr:tanach-5-3-12#rashi** (פירוש רש"י לספר דברים פרק ג פסוק יב)
+Secondary text URI | **jbr:tanach-secondary-x-y-z**, where secondary is the id of the secondary text
+Secondary text URI examples | **jbr:tanach-rashi-5-3-12** (פירוש רש"י לספר דברים פרק ג פסוק יב)
 
 ## Secondary text ids
 Name | ID
@@ -93,8 +93,8 @@ Primary text id | mishnetorah
 Secondary text ids | see list in table below
 Primary text URI | **jbr:mishnetorah-x-y-z-w**
 Primary text URI examples | **jbr:mishnetorah-1-1-1-1** (ספר המדע, הלכות יסודי התורה, פרק א, הלכה א)
-Secondary text URI | **jbr:mishnetorah-x-y-z-w#secondary**, where secondary is the id of the secondary text
-Secondary text URI examples | **jbr:mishnetorah-1-1-1-1#** (פירוש רש"י למסכת שקלים דף ג עמוד ב)
+Secondary text URI | **jbr:mishnetorah-secondary-x-y-z-w**, where secondary is the id of the secondary text
+Secondary text URI examples | **jbr:mishnetorah-kesefmishne-1-1-1-1**
 
 ## Secondary texts
 
@@ -116,7 +116,7 @@ text URI examples | **jbr:seferhamitzvot-3-1** (מצוות עשה א)
 
 * seferhamitzvot: http://www.toratemetfreeware.com/online/f_01550.html#HtmpReportNum0179_L2
 
-# Midrahraba (מדרש רבה על התורה)
+# Midrashraba (מדרש רבה על התורה)
 
 // TBD...
 
