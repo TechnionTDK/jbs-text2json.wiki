@@ -23,6 +23,8 @@ Primary text URI examples | **jbr:tanach-1-1-1** (בראשית פרק א פסו�
 Secondary text URI | **jbr:tanach-secondary-x-y-z**, where secondary is the id of the secondary text
 Secondary text URI examples | **jbr:tanach-rashi-5-3-12** (פירוש רש"י לספר דברים פרק ג פסוק יב)
 
+Note: previously we defined jbr:tanach-5-3-12#rashi but unfortunately it didn't work with Virtuoso queries.
+
 ## Secondary text ids
 Name | ID
 ------------- | --------------
