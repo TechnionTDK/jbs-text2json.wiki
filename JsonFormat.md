@@ -27,6 +27,10 @@ Attribute | Value | Comments | Related RDF Triplet
 
 # Additional Json attributes for the Tanach & Mefarshim
 
+* Notes to json23plet team:
+ * Each pasuk should have rdf:type jbo:Pasuk
+ * Each perush should have rdf:type jbo:Perush
+
 Attribute | Value | Comments | Related RDF Triplet
 ------------ | ------------- | ------------ | ------------
 "parasha" | the URI of the containing parasha, e.g., "parasha-1" | | "uri", "jbo:container", "parasha-uri"
@@ -36,6 +40,10 @@ Attribute | Value | Comments | Related RDF Triplet
 "positionInParasha" | the serial number of the element within the parasha, e.g., 110 | | "uri", jbo:positionInParasha, 110
 
 # Additional Json attributes for SeferHamitzvot
+
+* Notes to json23plet team:
+ * Each mitzva should have rdf:type jbo:Mitzva
+
 
 Attribute | Value | Comments | Related RDF Triplet
 ------------ | ------------- | ------------ | --------------
