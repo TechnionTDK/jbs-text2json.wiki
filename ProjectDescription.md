@@ -39,8 +39,11 @@ Text | URI and JSON
 
 * Testing - a comprehensive set of automatic JUnit tests should be developed to verify the correctness of the parsers.
 
-* Modularity - each parser should defined in a separate unit of code (class).
+* Modularity - each parser should be defined in a separate unit of code (class).
 
 * Reusability - common parsing (and testing) functionality should be shared among the parsers.
+ * You should define a common superclass for all parsers.
+ * The superclass should contain common functions and utils.
+ * The superclass should define a uniform structure for the parsers (abstract methods).
 
 * Extensibility - it should be easy to add another parser for a different raw text.
