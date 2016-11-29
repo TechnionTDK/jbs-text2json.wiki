@@ -20,7 +20,7 @@ The internal structure of each subject depends on the specific text it comes fro
 
 Attribute | Value | Comments | Related RDF Triplet
 ------------ | ------------- | ------------ | ----------------
-"uri" | the subject's URI, e.g., "tanach-1-1-1", "tanach-1-1-1#rashi" | | "jbr" prefix should be added all resources
+"uri" | the subject's URI, e.g., "tanach-1-1-1", "tanach-rashi-1-1-1" | | "jbr" prefix should be added all resources
 "text" | The text corresponding to the subject | | uri, jbo:text, "The text..."
 "titles" | an array holding one or more titles describing the subject | Make it simple to add more titles. By default, take the title that exists in the text | For each title: "uri", "rdfs:label", "The Title..."
 "sefer" | the URI of the containing sefer, e.g., "tanach-1" | | "uri", "jbo:container", "sefer-uri"
