@@ -15,7 +15,7 @@
 - Edit the file *chizkuni.txt*:
   - Remove all lines until "בראשית" (and in general, until the name of the first Tanach book that appears).
   - Add as a first line in the file the name of the perush ("פירוש חזקוני"). Note to start with the word "פירוש".
-  - Important: search for lines in the text that indicate the beginning of a new book (e.g., בראשית). Add the word ספר before it. That will help in the parsing. A tip: search for "Chapter 1" and the book name will appear before it. (Note: basically the word "ספר" is not required since we could implement the parser to match lines that begin with a Tanach book name and that have at most 3 words. By doing that, this editing step is not needed. If you go for it, change also the previously implemented parsers to match this naming scheme.)
+  - Make sure every book name is in its own line and alone. Example: "בראשית". Please make sure it is written the same way as it is in the JbsUtils class
 
 That's all.
 
